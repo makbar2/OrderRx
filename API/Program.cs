@@ -56,6 +56,7 @@ builder.Services.AddAuthorization();
 
 builder.Services.AddDbContext<DataContext>();
 
+builder.WebHost.UseUrls("https://localhost:7295");
 var app = builder.Build();
 
 // Use CORS middleware before other middleware
